@@ -100,22 +100,28 @@ const Header: React.FC = () => {
 
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-8">
+            {/* Active Link Logic */}
             {[
-              { label: t.nav.presentation, id: 'presentation-page' },
-              { label: t.nav.services, id: 'services-page' },
-              { label: t.nav.gallery, id: 'gallery-page' },
-              { label: t.nav.stats, id: 'stats-page' },
-              { label: t.nav.contact, id: 'contact-page' },
-            ].map((item) => (
-              <button
-                key={item.label}
-                onClick={() => handleNavigation(item.id)}
-                className={`text-xs font-medium tracking-widest uppercase hover:text-mhj-taupe transition-colors ${scrolled ? 'text-mhj-dark' : 'text-mhj-dark'
-                  }`}
-              >
-                {item.label}
-              </button>
-            ))}
+              { label: t.nav.presentation, id: 'presentation-page', path: '/presentation' },
+              { label: t.nav.services, id: 'services-page', path: '/services' },
+              { label: t.nav.gallery, id: 'gallery-page', path: '/gallery' },
+              { label: t.nav.stats, id: 'stats-page', path: '/stats' },
+              { label: t.nav.contact, id: 'contact-page', path: '/contact' },
+            ].map((item) => {
+              const isActive = location.pathname === item.path;
+              return (
+                <button
+                  key={item.label}
+                  onClick={() => handleNavigation(item.id)}
+                  className={`text-xs font-medium tracking-widest uppercase transition-colors ${isActive
+                    ? 'text-mhj-taupe font-bold border-b-2 border-mhj-taupe pb-1'
+                    : (scrolled ? 'text-mhj-dark hover:text-mhj-taupe' : 'text-mhj-dark hover:text-mhj-taupe')
+                    }`}
+                >
+                  {item.label}
+                </button>
+              );
+            })}
 
             {/* Language Dropdown */}
             <div className="relative ms-4" ref={dropdownRef}>
@@ -162,21 +168,25 @@ const Header: React.FC = () => {
       <div className={`fixed inset-0 bg-mhj-beige flex flex-col justify-center items-center gap-8 transition-transform duration-500 ease-in-out ${mobileMenuOpen ? 'translate-x-0' : (isRTL ? '-translate-x-full' : 'translate-x-full')
         } z-40`}>
         {[
-          { label: t.nav.home, id: Section.HOME },
-          { label: t.nav.presentation, id: 'presentation-page' },
-          { label: t.nav.services, id: 'services-page' },
-          { label: t.nav.gallery, id: 'gallery-page' },
-          { label: t.nav.stats, id: 'stats-page' },
-          { label: t.nav.contact, id: 'contact-page' },
-        ].map((item) => (
-          <button
-            key={item.id}
-            onClick={() => handleNavigation(item.id)}
-            className="text-2xl font-serif text-mhj-dark hover:text-mhj-taupe"
-          >
-            {item.label}
-          </button>
-        ))}
+          { label: t.nav.home, id: Section.HOME, path: '/' },
+          { label: t.nav.presentation, id: 'presentation-page', path: '/presentation' },
+          { label: t.nav.services, id: 'services-page', path: '/services' },
+          { label: t.nav.gallery, id: 'gallery-page', path: '/gallery' },
+          { label: t.nav.stats, id: 'stats-page', path: '/stats' },
+          { label: t.nav.contact, id: 'contact-page', path: '/contact' },
+        ].map((item) => {
+          const isActive = location.pathname === item.path;
+          return (
+            <button
+              key={item.id}
+              onClick={() => handleNavigation(item.id)}
+              className={`text-2xl font-serif hover:text-mhj-taupe transition-colors ${isActive ? 'text-mhj-taupe font-bold italic' : 'text-mhj-dark'
+                }`}
+            >
+              {item.label}
+            </button>
+          );
+        })}
 
         <div className="mt-8 flex flex-col gap-4 items-center">
           <span className="text-xs uppercase tracking-widest text-gray-500">Select Language</span>
