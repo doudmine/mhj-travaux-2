@@ -1,20 +1,6 @@
 
 import { TranslationStructure, MarketData } from './types';
-
-const SHARED_IMAGES = {
-  service1: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1000&auto=format&fit=crop",
-  service2: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000&auto=format&fit=crop",
-  service3: "https://images.unsplash.com/photo-1556910103-1c02745a30bf?q=80&w=1000&auto=format&fit=crop",
-  service4: "https://images.unsplash.com/photo-1584622050111-993a426fbf0a?q=80&w=1000&auto=format&fit=crop",
-  service5: "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=1000&auto=format&fit=crop",
-  service6: "https://images.unsplash.com/photo-1504384308090-c54be385263d?q=80&w=1000&auto=format&fit=crop",
-  gallery1: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop",
-  gallery2: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop",
-  gallery3: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=800&auto=format&fit=crop",
-  gallery4: "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=800&auto=format&fit=crop",
-  gallery5: "https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=800&auto=format&fit=crop",
-  gallery6: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=800&auto=format&fit=crop",
-};
+import { IMAGES } from './imageData';
 
 // Data extracted from the provided CSV - SPNM (2001-2019)
 // MT = Moyenne Taille (Medium Town) averages for rental values in MAD
@@ -233,12 +219,12 @@ export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure;
       title: "Services & \n Benefits",
       subtitle: "We work on all types of projects, both new builds and renovations.",
       items: [
-        { id: '1', title: "Interior Design - Renovation", description: "Complete transformation of residential spaces.", image: SHARED_IMAGES.service1 },
-        { id: '2', title: "Professional Space Planning", description: "Optimized layouts for offices and commercial areas.", image: SHARED_IMAGES.service2 },
-        { id: '3', title: "Kitchen Design", description: "Custom culinary spaces blending robustness and elegance.", image: SHARED_IMAGES.service3 },
-        { id: '4', title: "Bathroom Design", description: "Modern, functional, and relaxing bathroom concepts.", image: SHARED_IMAGES.service4 },
-        { id: '5', title: "Tiles & Flooring", description: "Expert installation of premium floor and wall coverings.", image: SHARED_IMAGES.service5 },
-        { id: '6', title: "Air conditioning - Heating", description: "Climate control solutions for year-round comfort.", image: SHARED_IMAGES.service6 }
+        { id: '1', title: "Interior Design - Renovation", description: "Complete transformation of residential spaces.", image: IMAGES.services.service1 },
+        { id: '2', title: "Professional Space Planning", description: "Optimized layouts for offices and commercial areas.", image: IMAGES.services.service2 },
+        { id: '3', title: "Kitchen Design", description: "Custom culinary spaces blending robustness and elegance.", image: IMAGES.services.service3 },
+        { id: '4', title: "Bathroom Design", description: "Modern, functional, and relaxing bathroom concepts.", image: IMAGES.services.service4 },
+        { id: '5', title: "Tiles & Flooring", description: "Expert installation of premium floor and wall coverings.", image: IMAGES.services.service5 },
+        { id: '6', title: "Air conditioning - Heating", description: "Climate control solutions for year-round comfort.", image: IMAGES.services.service6 }
       ],
       seeMore: "See More Services"
     },
@@ -246,12 +232,12 @@ export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure;
       title: "Explore Our Proudly \n Collection",
       viewMore: "View More",
       items: [
-        { title: "Mondrian Villa", image: SHARED_IMAGES.gallery1 },
-        { title: "Brera Kitchen", image: SHARED_IMAGES.gallery2 },
-        { title: "Nirnia Bath", image: SHARED_IMAGES.gallery3 },
-        { title: "Alea Pro", image: SHARED_IMAGES.gallery4 },
-        { title: "Artex Living", image: SHARED_IMAGES.gallery5 },
-        { title: "Nirnia Suite", image: SHARED_IMAGES.gallery6 },
+        { title: "Mondrian Villa", image: IMAGES.gallery.item1 },
+        { title: "Brera Kitchen", image: IMAGES.gallery.item2 },
+        { title: "Nirnia Bath", image: IMAGES.gallery.item3 },
+        { title: "Alea Pro", image: IMAGES.gallery.item4 },
+        { title: "Artex Living", image: IMAGES.gallery.item5 },
+        { title: "Nirnia Suite", image: IMAGES.gallery.item6 },
       ]
     },
     reviews: {
@@ -437,12 +423,12 @@ export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure;
       title: "Services & \n Avantages",
       subtitle: "Nous travaillons sur tous types de projets, construction neuve et rénovation.",
       items: [
-        { id: '1', title: "Architecture d'intérieur - Rénovation", description: "Transformation complète des espaces résidentiels.", image: SHARED_IMAGES.service1 },
-        { id: '2', title: "Aménagement d'espaces professionnels", description: "Agencements optimisés pour bureaux et commerces.", image: SHARED_IMAGES.service2 },
-        { id: '3', title: "Conception de Cuisine", description: "Espaces culinaires sur mesure alliant robustesse et élégance.", image: SHARED_IMAGES.service3 },
-        { id: '4', title: "Conception de Salle de Bain", description: "Concepts de salles de bains modernes, fonctionnels et relaxants.", image: SHARED_IMAGES.service4 },
-        { id: '5', title: "Carrelage & Revêtements", description: "Pose experte de revêtements de sol et muraux haut de gamme.", image: SHARED_IMAGES.service5 },
-        { id: '6', title: "Climatisation - Chauffage", description: "Solutions de climatisation pour un confort toute l'année.", image: SHARED_IMAGES.service6 }
+        { id: '1', title: "Architecture d'intérieur - Rénovation", description: "Transformation complète des espaces résidentiels.", image: IMAGES.services.service1 },
+        { id: '2', title: "Aménagement d'espaces professionnels", description: "Agencements optimisés pour bureaux et commerces.", image: IMAGES.services.service2 },
+        { id: '3', title: "Conception de Cuisine", description: "Espaces culinaires sur mesure alliant robustesse et élégance.", image: IMAGES.services.service3 },
+        { id: '4', title: "Conception de Salle de Bain", description: "Concepts de salles de bains modernes, fonctionnels et relaxants.", image: IMAGES.services.service4 },
+        { id: '5', title: "Carrelage & Revêtements", description: "Pose experte de revêtements de sol et muraux haut de gamme.", image: IMAGES.services.service5 },
+        { id: '6', title: "Climatisation - Chauffage", description: "Solutions de climatisation pour un confort toute l'année.", image: IMAGES.services.service6 }
       ],
       seeMore: "Voir Plus de Services"
     },
@@ -450,12 +436,12 @@ export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure;
       title: "Découvrez Notre \n Collection",
       viewMore: "Voir Plus",
       items: [
-        { title: "Villa Mondrian", image: SHARED_IMAGES.gallery1 },
-        { title: "Cuisine Brera", image: SHARED_IMAGES.gallery2 },
-        { title: "Salle de Bain Nirnia", image: SHARED_IMAGES.gallery3 },
-        { title: "Alea Pro", image: SHARED_IMAGES.gallery4 },
-        { title: "Salon Artex", image: SHARED_IMAGES.gallery5 },
-        { title: "Suite Nirnia", image: SHARED_IMAGES.gallery6 },
+        { title: "Villa Mondrian", image: IMAGES.gallery.item1 },
+        { title: "Cuisine Brera", image: IMAGES.gallery.item2 },
+        { title: "Salle de Bain Nirnia", image: IMAGES.gallery.item3 },
+        { title: "Alea Pro", image: IMAGES.gallery.item4 },
+        { title: "Salon Artex", image: IMAGES.gallery.item5 },
+        { title: "Suite Nirnia", image: IMAGES.gallery.item6 },
       ]
     },
     reviews: {
@@ -641,12 +627,12 @@ export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure;
       title: "خدمات & \n مزايا",
       subtitle: "نعمل على جميع أنواع المشاريع، سواء البناء الجديد أو التجديد.",
       items: [
-        { id: '1', title: "تصميم داخلي - تجديد", description: "تحويل كامل للمساحات السكنية.", image: SHARED_IMAGES.service1 },
-        { id: '2', title: "تخطيط المساحات المهنية", description: "تخطيطات محسنة للمكاتب والمساحات التجارية.", image: SHARED_IMAGES.service2 },
-        { id: '3', title: "تصميم المطابخ", description: "مساحات طهي مخصصة تمزج بين المتانة والأناقة.", image: SHARED_IMAGES.service3 },
-        { id: '4', title: "تصميم الحمامات", description: "مفاهيم حمامات حديثة وعملية ومريحة.", image: SHARED_IMAGES.service4 },
-        { id: '5', title: "البلاط والأرضيات", description: "تركيب خبير لأغطية الأرضيات والجدران المتميزة.", image: SHARED_IMAGES.service5 },
-        { id: '6', title: "تكييف الهواء - تدفئة", description: "حلول التحكم في المناخ لراحة طوال العام.", image: SHARED_IMAGES.service6 }
+        { id: '1', title: "تصميم داخلي - تجديد", description: "تحويل كامل للمساحات السكنية.", image: IMAGES.services.service1 },
+        { id: '2', title: "تخطيط المساحات المهنية", description: "تخطيطات محسنة للمكاتب والمساحات التجارية.", image: IMAGES.services.service2 },
+        { id: '3', title: "تصميم المطابخ", description: "مساحات طهي مخصصة تمزج بين المتانة والأناقة.", image: IMAGES.services.service3 },
+        { id: '4', title: "تصميم الحمامات", description: "مفاهيم حمامات حديثة وعملية ومريحة.", image: IMAGES.services.service4 },
+        { id: '5', title: "البلاط والأرضيات", description: "تركيب خبير لأغطية الأرضيات والجدران المتميزة.", image: IMAGES.services.service5 },
+        { id: '6', title: "تكييف الهواء - تدفئة", description: "حلول التحكم في المناخ لراحة طوال العام.", image: IMAGES.services.service6 }
       ],
       seeMore: "شاهد المزيد من الخدمات"
     },
@@ -654,12 +640,12 @@ export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure;
       title: "اكتشف مجموعتنا \n الفاخرة",
       viewMore: "عرض المزيد",
       items: [
-        { title: "فيلا موندريان", image: SHARED_IMAGES.gallery1 },
-        { title: "مطبخ بريرا", image: SHARED_IMAGES.gallery2 },
-        { title: "حمام نيرنيا", image: SHARED_IMAGES.gallery3 },
-        { title: "أليا برو", image: SHARED_IMAGES.gallery4 },
-        { title: "صالون أرتكس", image: SHARED_IMAGES.gallery5 },
-        { title: "جناح نيرنيا", image: SHARED_IMAGES.gallery6 },
+        { title: "فيلا موندريان", image: IMAGES.gallery.item1 },
+        { title: "مطبخ بريرا", image: IMAGES.gallery.item2 },
+        { title: "حمام نيرنيا", image: IMAGES.gallery.item3 },
+        { title: "أليا برو", image: IMAGES.gallery.item4 },
+        { title: "صالون أرتكس", image: IMAGES.gallery.item5 },
+        { title: "جناح نيرنيا", image: IMAGES.gallery.item6 },
       ]
     },
     reviews: {
@@ -845,12 +831,12 @@ export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure;
       title: "ⵉⵙⵡⵓⵔⵉⵏ & \n ⵉⵎⴰⵥⵍⵏ",
       subtitle: "ⵏⵙⵡⵓⵔⵉ ⵖⴼ ⴰⴽⴽⵯ ⵉⵙⵏⴼⴰⵔⵏ, ⴰⵙⴽⵓ ⴰⵎⴰⵢⵏⵓ ⴷ ⵓⵙⵎⴰⵢⵏⵓ.",
       items: [
-        { id: '1', title: "ⴰⵙⵖⴰⵍ ⵏ ⵓⴳⵏⵙⵓ - ⴰⵙⵎⴰⵢⵏⵓ", description: "ⴰⵙⵎⴰⵢⵏⵓ ⵏ ⵜⵣⴷⴷⵓⵖⵜ.", image: SHARED_IMAGES.service1 },
-        { id: '2', title: "ⴰⵙⵖⴰⵍ ⵏ ⵜⵇⴰⵄⵉⵏ ⵜⵉⵎⵓⵣⴰⵢⵉⵏ", description: "ⴰⵙⵖⴰⵍ ⵏ ⵍⴱⵉⵔⵓⵢⴰⵜ ⴷ ⵜⵇⴰⵄⵉⵏ ⵏ ⵜⵙⴱⴱⴰⴱⵜ.", image: SHARED_IMAGES.service2 },
-        { id: '3', title: "ⴰⵙⵖⴰⵍ ⵏ ⵜⴽⵓⵣⵉⵏⵜ", description: "ⵜⵉⴽⵓⵣⵉⵏⵉⵏ ⵙ ⵓⵙⵖⴰⵍ ⴷ ⵜⵖⴰⵔⴰ.", image: SHARED_IMAGES.service3 },
-        { id: '4', title: "ⴰⵙⵖⴰⵍ ⵏ ⵜⵎⴰⵔⵉⵡⵉⵏ", description: "ⵜⵉⵎⴰⵔⵉⵡⵉⵏ ⵜⵉⵜⵔⴰⵔⵉⵏ.", image: SHARED_IMAGES.service4 },
-        { id: '5', title: "ⵥⵍⵍⵉⵊ ⴷ ⵓⵙⴱⵍⵖ", description: "ⴰⵙⵔⵓⵙ ⵏ ⵥⵍⵍⵉⵊ ⴷ ⵓⵙⴱⵍⵖ ⵏ ⵡⴰⴽⴰⵍ ⴷ ⵉⵖⵓⵔⴱⴰⵏ.", image: SHARED_IMAGES.service5 },
-        { id: '6', title: "ⴰⵙⴼⴰⴹ - ⴰⵙⵔⵖ", description: "ⴰⵙⴼⴰⴹ ⴷ ⵓⵙⵔⵖ ⵉ ⵓⵙⴳⴳⵯⴰⵙ ⴰⴽⴽⵯ.", image: SHARED_IMAGES.service6 }
+        { id: '1', title: "ⴰⵙⵖⴰⵍ ⵏ ⵓⴳⵏⵙⵓ - ⴰⵙⵎⴰⵢⵏⵓ", description: "ⴰⵙⵎⴰⵢⵏⵓ ⵏ ⵜⵣⴷⴷⵓⵖⵜ.", image: IMAGES.services.service1 },
+        { id: '2', title: "ⴰⵙⵖⴰⵍ ⵏ ⵜⵇⴰⵄⵉⵏ ⵜⵉⵎⵓⵣⴰⵢⵉⵏ", description: "ⴰⵙⵖⴰⵍ ⵏ ⵍⴱⵉⵔⵓⵢⴰⵜ ⴷ ⵜⵇⴰⵄⵉⵏ ⵏ ⵜⵙⴱⴱⴰⴱⵜ.", image: IMAGES.services.service2 },
+        { id: '3', title: "ⴰⵙⵖⴰⵍ ⵏ ⵜⴽⵓⵣⵉⵏⵜ", description: "ⵜⵉⴽⵓⵣⵉⵏⵉⵏ ⵙ ⵓⵙⵖⴰⵍ ⴷ ⵜⵖⴰⵔⴰ.", image: IMAGES.services.service3 },
+        { id: '4', title: "ⴰⵙⵖⴰⵍ ⵏ ⵜⵎⴰⵔⵉⵡⵉⵏ", description: "ⵜⵉⵎⴰⵔⵉⵡⵉⵏ ⵜⵉⵜⵔⴰⵔⵉⵏ.", image: IMAGES.services.service4 },
+        { id: '5', title: "ⵥⵍⵍⵉⵊ ⴷ ⵓⵙⴱⵍⵖ", description: "ⴰⵙⵔⵓⵙ ⵏ ⵥⵍⵍⵉⵊ ⴷ ⵓⵙⴱⵍⵖ ⵏ ⵡⴰⴽⴰⵍ ⴷ ⵉⵖⵓⵔⴱⴰⵏ.", image: IMAGES.services.service5 },
+        { id: '6', title: "ⴰⵙⴼⴰⴹ - ⴰⵙⵔⵖ", description: "ⴰⵙⴼⴰⴹ ⴷ ⵓⵙⵔⵖ ⵉ ⵓⵙⴳⴳⵯⴰⵙ ⴰⴽⴽⵯ.", image: IMAGES.services.service6 }
       ],
       seeMore: "ⵥⵕ ⵓⴳⴳⴰⵔ ⵏ ⵉⵙⵡⵓⵔⵉⵏ"
     },
@@ -858,12 +844,12 @@ export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure;
       title: "ⵙⵙⵏ ⵜⴰⵙⴳⵓⵏⵜ \n ⵏⵏⵖ",
       viewMore: "ⵥⵕ ⵓⴳⴳⴰⵔ",
       items: [
-        { title: "ⴼⵉⵍⵍⴰ ⵎⵓⵏⴷⵔⵢⴰⵏ", image: SHARED_IMAGES.gallery1 },
-        { title: "ⵜⴰⴽⵓⵣⵉⵏⵜ ⴱⵔⵉⵔⴰ", image: SHARED_IMAGES.gallery2 },
-        { title: "ⵜⴰⵎⴰⵔⵉⵡⵜ ⵏⵉⵔⵏⵢⴰ", image: SHARED_IMAGES.gallery3 },
-        { title: "ⴰⵍⵢⴰ ⴱⵕⵓ", image: SHARED_IMAGES.gallery4 },
-        { title: "ⴰⵔⵜⵉⴽⵙ", image: SHARED_IMAGES.gallery5 },
-        { title: "ⵏⵉⵔⵏⵢⴰ", image: SHARED_IMAGES.gallery6 },
+        { title: "ⴼⵉⵍⵍⴰ ⵎⵓⵏⴷⵔⵢⴰⵏ", image: IMAGES.gallery.item1 },
+        { title: "ⵜⴰⴽⵓⵣⵉⵏⵜ ⴱⵔⵉⵔⴰ", image: IMAGES.gallery.item2 },
+        { title: "ⵜⴰⵎⴰⵔⵉⵡⵜ ⵏⵉⵔⵏⵢⴰ", image: IMAGES.gallery.item3 },
+        { title: "ⴰⵍⵢⴰ ⴱⵕⵓ", image: IMAGES.gallery.item4 },
+        { title: "ⴰⵔⵜⵉⴽⵙ", image: IMAGES.gallery.item5 },
+        { title: "ⵏⵉⵔⵏⵢⴰ", image: IMAGES.gallery.item6 },
       ]
     },
     reviews: {
