@@ -3,6 +3,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { Section, Language } from '../types';
 import { useNavigate, useLocation } from 'react-router-dom';
+import { IMAGES } from '../imageData';
 
 const Header: React.FC = () => {
   const { t, language, setLanguage, isRTL } = useLanguage();
@@ -91,7 +92,7 @@ const Header: React.FC = () => {
                 Example: src="/assets/mhj-logo.png"
              */}
             <img
-              src="https://placehold.co/240x80/transparent/121212?text=MHJ+WORKS"
+              src={IMAGES.logo}
               alt={t.company.name}
               className="h-10 md:h-12 w-auto object-contain"
             />
