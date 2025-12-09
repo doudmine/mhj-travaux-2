@@ -16,31 +16,86 @@ const SHARED_IMAGES = {
   gallery6: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=800&auto=format&fit=crop",
 };
 
-// Data extracted from the provided CSV (Selection of key regions and averages)
+// Data extracted from the provided CSV - SPNM (2001-2019)
+// MT = Moyenne Taille (Medium Town) averages for rental values in MAD
 export const MARKET_DATA: MarketData[] = [
-  // Casablanca Settat
-  { region: "Casablanca Settat", type: "Villa", size: "Average (MT)", values: [8799,9034,8731,8765,9253,10283,11622,12897,13472,13736,14289,14120,14312,14559,14106,14110,14223,14179,14299] },
-  { region: "Casablanca Settat", type: "Appartement standing", size: "Average (MT)", values: [4708,4776,4792,4869,4787,4901,5070,5348,5493,5584,5669,5683,5720,5776,5697,5777,5844,5867,5950] },
-  { region: "Casablanca Settat", type: "Appartement économique", size: "Average (MT)", values: [1844,1891,1857,1905,1996,2016,2038,2190,2286,2447,2544,2656,2725,2782,2777,2798,2849,2886,2934] },
-  
-  // Rabat Salé Kénitra
-  { region: "Rabat Salé Kénitra", type: "Villa", size: "Average (MT)", values: [6317,6541,6826,7197,7224,7341,7562,7737,7823,7979,8091,8281,8444,8616,8692,8883,8916,8997,9129] },
-  { region: "Rabat Salé Kénitra", type: "Appartement standing", size: "Average (MT)", values: [2689,2783,2799,2894,2914,2942,3009,3152,3202,3231,3303,3475,3599,3724,3835,3939,3975,4030,4100] },
-  
-  // Souss Massa
-  { region: "Souss Massa", type: "Villa", size: "Average (MT)", values: [5261,5501,5553,5811,6098,6571,6917,7383,7357,7514,7563,7488,7559,7577,7670,7762,7814,7861,7833] },
-  { region: "Souss Massa", type: "Appartement standing", size: "Average (MT)", values: [2432,2455,2632,2821,2967,2916,2796,2901,2923,3006,3061,3103,3193,3233,3290,3393,3440,3481,3524] },
-  
-  // Marrakech Safi
-  { region: "Marrakech Safi", type: "Villa", size: "Average (MT)", values: [4662,5221,5547,5760,5957,6323,6961,7237,7498,7572,7704,8153,8342,8513,8577,8603,8590,8719,8801] },
-  { region: "Marrakech Safi", type: "Appartement standing", size: "Average (MT)", values: [2232,2449,2620,2796,2928,3038,3231,3381,3551,3896,4067,3964,3985,4102,4179,4247,4269,4334,4404] },
-  
-  // Tanger Tétouan Al Hoceima
-  { region: "Tanger Tétouan Al Hoceima", type: "Villa", size: "Average (MT)", values: [7360,7173,7478,7474,7001,7080,6974,7328,7266,7788,7959,7955,8038,8105,8225,8311,8430,8539,8671] },
-  { region: "Tanger Tétouan Al Hoceima", type: "Appartement standing", size: "Average (MT)", values: [2730,2653,2828,2852,3017,3187,3298,3370,3125,3222,3404,3515,3521,3650,3748,3848,3952,4020,4085] },
+  // ========== Tanger Tétouan Al Hoceima ==========
+  { region: "Tanger Tétouan Al Hoceima", type: "Villa", size: "MT", values: [7360, 7173, 7478, 7474, 7001, 7080, 6974, 7328, 7266, 7788, 7959, 7955, 8038, 8105, 8225, 8311, 8430, 8539, 8671] },
+  { region: "Tanger Tétouan Al Hoceima", type: "Appartement standing", size: "MT", values: [2730, 2653, 2828, 2852, 3017, 3187, 3298, 3370, 3125, 3222, 3404, 3515, 3521, 3650, 3748, 3848, 3952, 4020, 4085] },
+  { region: "Tanger Tétouan Al Hoceima", type: "Appartement économique", size: "MT", values: [1379, 1472, 1554, 1671, 1837, 1967, 2115, 2182, 2068, 2207, 2281, 2382, 2478, 2552, 2657, 2721, 2760, 2794, 2812] },
+  { region: "Tanger Tétouan Al Hoceima", type: "Maison sur lot économique", size: "MT", values: [1328, 1397, 1460, 1467, 1516, 1575, 1645, 1718, 1758, 1883, 1969, 2035, 2119, 2186, 2273, 2316, 2371, 2423, 2465] },
 
-  // National Average
-  { region: "National", type: "Villa", size: "Average (MT)", values: [5889,6078,6150,6275,6492,6908,7394,7884,8086,8309,8532,8590,8705,8853,8940,9016,9098,9147,9245] }
+  // ========== Oriental ==========
+  { region: "Oriental", type: "Villa", size: "MT", values: [3507, 3549, 3662, 3707, 3665, 3709, 3812, 3953, 4093, 4224, 4298, 4376, 4418, 4451, 4473, 4492, 4575, 4632, 4675] },
+  { region: "Oriental", type: "Appartement standing", size: "MT", values: [1715, 1763, 1847, 1879, 1862, 1860, 1909, 1937, 1966, 2085, 2134, 2177, 2201, 2214, 2324, 2389, 2461, 2492, 2551] },
+  { region: "Oriental", type: "Appartement économique", size: "MT", values: [1026, 1095, 1136, 1200, 1249, 1275, 1323, 1362, 1422, 1467, 1497, 1524, 1546, 1559, 1631, 1650, 1717, 1745, 1780] },
+  { region: "Oriental", type: "Maison sur lot économique", size: "MT", values: [886, 906, 941, 978, 1026, 1051, 1104, 1154, 1209, 1242, 1268, 1320, 1348, 1362, 1451, 1474, 1537, 1562, 1587] },
+
+  // ========== Fès Meknès ==========
+  { region: "Fès Meknès", type: "Villa", size: "MT", values: [3140, 3378, 3484, 3518, 3903, 4338, 4663, 4817, 4965, 5187, 5341, 5638, 5620, 5780, 5885, 6011, 6124, 6187, 6223] },
+  { region: "Fès Meknès", type: "Appartement standing", size: "MT", values: [2526, 2521, 2718, 3123, 3230, 3291, 3368, 3572, 3753, 3879, 3893, 3836, 3867, 3906, 4006, 4078, 4121, 4123, 4050] },
+  { region: "Fès Meknès", type: "Appartement économique", size: "MT", values: [1234, 1194, 1186, 1156, 1220, 1231, 1266, 1329, 1406, 1519, 1583, 1645, 1696, 1713, 1725, 1749, 1778, 1802, 1829] },
+  { region: "Fès Meknès", type: "Maison sur lot économique", size: "MT", values: [1052, 1073, 1053, 1015, 1031, 1070, 1072, 1135, 1198, 1272, 1337, 1380, 1411, 1449, 1480, 1519, 1564, 1588, 1614] },
+
+  // ========== Rabat Salé Kénitra ==========
+  { region: "Rabat Salé Kénitra", type: "Villa", size: "MT", values: [6317, 6541, 6826, 7197, 7224, 7341, 7562, 7737, 7823, 7979, 8091, 8281, 8444, 8616, 8692, 8883, 8916, 8997, 9129] },
+  { region: "Rabat Salé Kénitra", type: "Appartement standing", size: "MT", values: [2689, 2783, 2799, 2894, 2914, 2942, 3009, 3152, 3202, 3231, 3303, 3475, 3599, 3724, 3835, 3939, 3975, 4030, 4100] },
+  { region: "Rabat Salé Kénitra", type: "Appartement économique", size: "MT", values: [1382, 1366, 1419, 1493, 1573, 1683, 1748, 1818, 1872, 1910, 1963, 2077, 2153, 2233, 2353, 2363, 2377, 2435, 2511] },
+  { region: "Rabat Salé Kénitra", type: "Maison sur lot économique", size: "MT", values: [1234, 1318, 1351, 1354, 1398, 1484, 1505, 1561, 1627, 1659, 1705, 1812, 1873, 1933, 2002, 2048, 2072, 2121, 2207] },
+
+  // ========== Béni Mellal Khénifra ==========
+  { region: "Béni Mellal Khénifra", type: "Villa", size: "MT", values: [2235, 2361, 2400, 2457, 2479, 2503, 2528, 2588, 2632, 2696, 2722, 2749, 2776, 2896, 3058, 3130, 3145, 3219, 3279] },
+  { region: "Béni Mellal Khénifra", type: "Appartement standing", size: "MT", values: [1609, 1591, 1632, 1709, 1788, 1788, 1802, 1848, 1922, 2014, 2122, 2230, 2251, 2379, 2442, 2492, 2496, 2559, 2577] },
+  { region: "Béni Mellal Khénifra", type: "Appartement économique", size: "MT", values: [1010, 1026, 1074, 1129, 1140, 1142, 1183, 1208, 1250, 1257, 1264, 1271, 1278, 1285, 1294, 1318, 1342, 1365, 1417] },
+  { region: "Béni Mellal Khénifra", type: "Maison sur lot économique", size: "MT", values: [1151, 1172, 1206, 1222, 1186, 1150, 1151, 1170, 1192, 1205, 1226, 1247, 1269, 1291, 1316, 1368, 1419, 1473, 1548] },
+
+  // ========== Casablanca Settat ==========
+  { region: "Casablanca Settat", type: "Villa", size: "MT", values: [8799, 9034, 8731, 8765, 9253, 10283, 11622, 12897, 13472, 13736, 14289, 14120, 14312, 14559, 14106, 14110, 14223, 14179, 14299] },
+  { region: "Casablanca Settat", type: "Appartement standing", size: "MT", values: [4708, 4776, 4792, 4869, 4787, 4901, 5070, 5348, 5493, 5584, 5669, 5683, 5720, 5776, 5697, 5777, 5844, 5867, 5950] },
+  { region: "Casablanca Settat", type: "Appartement économique", size: "MT", values: [1844, 1891, 1857, 1905, 1996, 2016, 2038, 2190, 2286, 2447, 2544, 2656, 2725, 2782, 2777, 2798, 2849, 2886, 2934] },
+  { region: "Casablanca Settat", type: "Maison sur lot économique", size: "MT", values: [1441, 1501, 1569, 1633, 1735, 1815, 1871, 1965, 2071, 2144, 2264, 2399, 2460, 2507, 2506, 2516, 2544, 2598, 2638] },
+
+  // ========== Marrakech Safi ==========
+  { region: "Marrakech Safi", type: "Villa", size: "MT", values: [4662, 5221, 5547, 5760, 5957, 6323, 6961, 7237, 7498, 7572, 7704, 8153, 8342, 8513, 8577, 8603, 8590, 8719, 8801] },
+  { region: "Marrakech Safi", type: "Appartement standing", size: "MT", values: [2232, 2449, 2620, 2796, 2928, 3038, 3231, 3381, 3551, 3896, 4067, 3964, 3985, 4102, 4179, 4247, 4269, 4334, 4404] },
+  { region: "Marrakech Safi", type: "Appartement économique", size: "MT", values: [1237, 1326, 1372, 1445, 1478, 1536, 1612, 1689, 1769, 1924, 2038, 2130, 2183, 2259, 2253, 2280, 2297, 2323, 2376] },
+  { region: "Marrakech Safi", type: "Maison sur lot économique", size: "MT", values: [1056, 1104, 1153, 1219, 1264, 1311, 1352, 1439, 1527, 1595, 1675, 1763, 1816, 1860, 1889, 1906, 1920, 1965, 2016] },
+
+  // ========== Draâ Tafilalet ==========
+  { region: "Draâ Tafilalet", type: "Villa", size: "MT", values: [3218, 3265, 3316, 3334, 3395, 3413, 3464, 3516, 3569, 3622, 3675, 3729, 3835, 3943, 4066, 4140, 4244, 4328, 4524] },
+  { region: "Draâ Tafilalet", type: "Appartement standing", size: "MT", values: [1226, 1255, 1265, 1276, 1288, 1298, 1309, 1320, 1331, 1342, 1353, 1364, 1405, 1448, 1493, 1547, 1595, 1653, 1761] },
+  { region: "Draâ Tafilalet", type: "Appartement économique", size: "MT", values: [824, 843, 846, 850, 854, 857, 861, 865, 868, 872, 876, 880, 918, 957, 1000, 1041, 1095, 1148, 1237] },
+  { region: "Draâ Tafilalet", type: "Maison sur lot économique", size: "MT", values: [871, 890, 895, 900, 904, 909, 914, 919, 925, 930, 935, 940, 958, 977, 994, 1021, 1060, 1087, 1144] },
+
+  // ========== Souss Massa ==========
+  { region: "Souss Massa", type: "Villa", size: "MT", values: [5261, 5501, 5553, 5811, 6098, 6571, 6917, 7383, 7357, 7514, 7563, 7488, 7559, 7577, 7670, 7762, 7814, 7861, 7833] },
+  { region: "Souss Massa", type: "Appartement standing", size: "MT", values: [2432, 2455, 2632, 2821, 2967, 2916, 2796, 2901, 2923, 3006, 3061, 3103, 3193, 3233, 3290, 3393, 3440, 3481, 3524] },
+  { region: "Souss Massa", type: "Appartement économique", size: "MT", values: [1570, 1684, 1676, 1688, 1656, 1690, 1704, 1728, 1770, 1814, 1879, 1926, 1985, 2038, 2065, 2091, 2128, 2159, 2156] },
+  { region: "Souss Massa", type: "Maison sur lot économique", size: "MT", values: [1419, 1404, 1411, 1402, 1343, 1357, 1363, 1377, 1432, 1477, 1535, 1571, 1665, 1735, 1754, 1780, 1801, 1829, 1842] },
+
+  // ========== Guelmim Oued Noun ==========
+  { region: "Guelmim Oued Noun", type: "Villa", size: "MT", values: [4671, 4643, 4581, 4474, 4374, 4293, 4290, 4406, 4598, 4579, 4628, 4672, 4695, 4859, 4714, 4738, 4772, 4820, 4860] },
+  { region: "Guelmim Oued Noun", type: "Appartement standing", size: "MT", values: [1571, 1561, 1510, 1450, 1494, 1527, 1475, 1451, 1427, 1482, 1469, 1480, 1498, 1510, 1545, 1567, 1575, 1615, 1655] },
+  { region: "Guelmim Oued Noun", type: "Appartement économique", size: "MT", values: [858, 829, 859, 899, 914, 922, 886, 920, 964, 1021, 1030, 1041, 1048, 1057, 1059, 1080, 1098, 1119, 1146] },
+  { region: "Guelmim Oued Noun", type: "Maison sur lot économique", size: "MT", values: [836, 866, 838, 795, 769, 775, 792, 832, 877, 905, 891, 891, 910, 965, 1016, 1031, 1045, 1062, 1089] },
+
+  // ========== Laâyoune Sakia Al Hamra ==========
+  { region: "Laâyoune Sakia Al Hamra", type: "Villa", size: "MT", values: [7296, 7507, 7718, 7929, 8239, 8450, 8661, 8872, 9083, 9294, 9503, 9050, 9264, 9368, 9558, 9693, 9698, 9769, 9839] },
+  { region: "Laâyoune Sakia Al Hamra", type: "Appartement standing", size: "MT", values: [1440, 1481, 1547, 1590, 1708, 1752, 1843, 1937, 2038, 2172, 2288, 2313, 2329, 2390, 2462, 2513, 2568, 2593, 2635] },
+  { region: "Laâyoune Sakia Al Hamra", type: "Appartement économique", size: "MT", values: [1011, 1047, 1093, 1153, 1169, 1205, 1267, 1303, 1353, 1402, 1438, 1476, 1515, 1561, 1571, 1593, 1616, 1634, 1674] },
+  { region: "Laâyoune Sakia Al Hamra", type: "Maison sur lot économique", size: "MT", values: [881, 924, 968, 1021, 1046, 1079, 1168, 1209, 1274, 1318, 1352, 1403, 1451, 1499, 1524, 1541, 1568, 1581, 1620] },
+
+  // ========== Eddakhla Oued Eddahab ==========
+  { region: "Eddakhla Oued Eddahab", type: "Villa", size: "MT", values: [4743, 4792, 4776, 4776, 4537, 4776, 4811, 4888, 4906, 5051, 5195, 5340, 5485, 5629, 5586, 5725, 6167, 6449, 7138] },
+  { region: "Eddakhla Oued Eddahab", type: "Appartement standing", size: "MT", values: [1953, 1836, 1707, 1605, 1585, 1712, 1838, 1941, 2020, 2068, 2116, 2163, 2211, 2259, 2100, 2064, 2266, 2390, 2711] },
+  { region: "Eddakhla Oued Eddahab", type: "Appartement économique", size: "MT", values: [1396, 1350, 1275, 1345, 1353, 1443, 1539, 1578, 1626, 1662, 1699, 1735, 1772, 1789, 1730, 1768, 1858, 1825, 2003] },
+  { region: "Eddakhla Oued Eddahab", type: "Maison sur lot économique", size: "MT", values: [1085, 1101, 1139, 1190, 1271, 1390, 1484, 1540, 1607, 1611, 1615, 1619, 1623, 1627, 1543, 1533, 1620, 1702, 1898] },
+
+  // ========== National Average ==========
+  { region: "National", type: "Villa", size: "MT", values: [5889, 6078, 6150, 6275, 6492, 6908, 7394, 7884, 8086, 8309, 8532, 8590, 8705, 8853, 8940, 9016, 9098, 9147, 9245] },
+  { region: "National", type: "Appartement standing", size: "MT", values: [2870, 2917, 3006, 3131, 3229, 3299, 3387, 3541, 3597, 3704, 3792, 3835, 3882, 3960, 4044, 4124, 4182, 4222, 4276] },
+  { region: "National", type: "Appartement économique", size: "MT", values: [1402, 1440, 1458, 1508, 1596, 1648, 1702, 1781, 1825, 1925, 1993, 2075, 2136, 2188, 2241, 2268, 2305, 2340, 2383] },
+  { region: "National", type: "Maison sur lot économique", size: "MT", values: [1217, 1263, 1299, 1319, 1378, 1431, 1467, 1531, 1600, 1662, 1733, 1813, 1869, 1917, 1968, 1996, 2031, 2075, 2122] }
 ];
 
 export const TRANSLATIONS: { en: TranslationStructure; fr: TranslationStructure; ar: TranslationStructure; ber: TranslationStructure } = {
