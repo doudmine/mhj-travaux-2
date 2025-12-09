@@ -1,5 +1,5 @@
 export const IMAGES = {
-    logo: "/images/logo.svg",
+    logo: "/images/MHJ-logo.png",
     hero: {
         main: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=2000&auto=format&fit=crop"
     },
@@ -11,10 +11,10 @@ export const IMAGES = {
     services: {
         service1: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1000&auto=format&fit=crop",
         service2: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000&auto=format&fit=crop",
-        service3: "https://images.unsplash.com/photo-1556910103-1c02745a30bf?q=80&w=1000&auto=format&fit=crop",
-        service4: "https://images.unsplash.com/photo-1584622050111-993a426fbf0a?q=80&w=1000&auto=format&fit=crop",
+        service3: "/images/kitchen.jpg",
+        service4: "/images/bathroom.jpg",
         service5: "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=1000&auto=format&fit=crop",
-        service6: "https://images.unsplash.com/photo-1504384308090-c54be385263d?q=80&w=1000&auto=format&fit=crop",
+        service6: "/images/heating.jpg",
         pageHero: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2000&auto=format&fit=crop"
     },
     gallery: {
@@ -43,7 +43,7 @@ export const IMAGES = {
         craftsmanship: "https://images.unsplash.com/photo-1617103996702-96ff29b1c467?q=80&w=1000&auto=format&fit=crop"
     },
     stats: {
-        hero: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2000&auto=format&fit=crop"
+        hero: "/images/stats.jpg"
     },
     contact: {
         hero: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2000&auto=format&fit=crop",
